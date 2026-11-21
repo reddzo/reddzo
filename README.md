@@ -1,12 +1,12 @@
-<img width="723" height="351" alt="result" src="https://github.com/user-attachments/assets/4ef24602-c657-4b29-938e-52041d9cffc2" />
+<img width="636" height="414" alt="result" src="https://github.com/user-attachments/assets/50400f1f-048d-4dbf-b805-0533b9be4a09" />
 
 lalala hi there
 
-<img width="470" height="603" alt="result" src="https://github.com/user-attachments/assets/3b40010a-2def-42a4-8a92-6deef1d9214e" />
+<img width="238" height="312" alt="result" src="https://github.com/user-attachments/assets/61d2f33b-543e-4878-a6e2-945a64b852a0" />
 
 i love dandy's world
 
-<img width="605" height="569" alt="result" src="https://github.com/user-attachments/assets/f4d421f0-bb94-4388-b119-ce22dcfdc8a8" />
+<img width="464" height="598" alt="result" src="https://github.com/user-attachments/assets/f76b690d-1bf8-4170-aa9e-f43311d01d74" />
 
-no links just spam follows
+cxh always :D
 
