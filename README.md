@@ -1,12 +1,14 @@
-<img width="636" height="414" alt="result" src="https://github.com/user-attachments/assets/50400f1f-048d-4dbf-b805-0533b9be4a09" />
+<img width="462" height="209" alt="result" src="https://github.com/user-attachments/assets/cb6dee68-7d6e-4ca9-aee1-652f9c67f826" />
 
-lalala hi there
+# uhhhh idk I need a new one this is a wip
 
-<img width="238" height="312" alt="result" src="https://github.com/user-attachments/assets/61d2f33b-543e-4878-a6e2-945a64b852a0" />
+<img width="540" height="539" alt="result" src="https://github.com/user-attachments/assets/0d466fdc-0d70-41c6-891a-8bb1657d8a06" />
 
-i love dandy's world
+# blehhhhh
+<img width="615" height="690" alt="result" src="https://github.com/user-attachments/assets/32b4c992-62ee-4688-9ae5-9e6fdd6c1f58" />
 
-<img width="464" height="598" alt="result" src="https://github.com/user-attachments/assets/f76b690d-1bf8-4170-aa9e-f43311d01d74" />
+# okay bye
 
-cxh always :D
+
+
 
